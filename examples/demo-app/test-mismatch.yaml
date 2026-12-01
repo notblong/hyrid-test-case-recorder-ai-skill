@@ -1,0 +1,13 @@
+name: demo-selector
+baseUrl: http://localhost:4567
+network:
+  include: ["/api/"]
+  exclude: []
+steps:
+  - { action: goto, url: /login }
+  - { id: login, mode: manual, action: manual, instruction: "Log in with the test account", doneWhen: { url: "**/dashboard*" } }
+  - { action: fill, target: { placeholder: Search items }, value: ap }
+  - { action: click, target: { testid: load, role: button, name: Load items } }
+  - { action: expectText, target: { css: "#list" }, text: cherry }
+  - { action: click, target: { role: button, name: Load report } }
+  - { action: expectText, target: { css: "#list" }, text: REPORT }

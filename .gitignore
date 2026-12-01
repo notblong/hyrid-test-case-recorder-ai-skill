@@ -1,0 +1,5 @@
+node_modules/
+runs/
+shots/
+test-output/
+*.auth.json

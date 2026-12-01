@@ -1,0 +1,16 @@
+{
+  "name": "hybrid-test-recorder",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Agent skill: record a manual browser test, replay it in hybrid mode (agent + human), diagnose failures as network vs JavaScript vs test.",
+  "license": "MIT",
+  "scripts": {
+    "test": "bash test/e2e.sh",
+    "check-sync": "node test/check-sync.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.50.0",
+    "yaml": "^2.5.0"
+  }
+}
